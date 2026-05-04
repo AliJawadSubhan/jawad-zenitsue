@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(cd \"C:\\\\\\\\Users\\\\\\\\Ali Bros\\\\\\\\Downloads\\\\\\\\ali-jawad-portfolio\")",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "mcp__plugin_context7_context7__resolve-library-id",
+      "mcp__plugin_context7_context7__query-docs",
+      "Bash(ls -la \"C:\\\\\\\\Users\\\\\\\\Ali Bros\\\\\\\\Downloads\\\\\\\\ali-jawad-portfolio\\\\\\\\node_modules\\\\\\\\three\\\\\\\\examples\\\\\\\\jsm\\\\\\\\loaders\\\\\\\\GLTFLoader.js\")"
+    ]
+  }
+}

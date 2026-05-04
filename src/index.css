@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Inter:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@font-face {
+  font-family: "TT Norms Pro";
+  src: url("./assets/fonts/TT-Norms-Pro-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "TT Norms Pro", "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --color-primary: #f2b233;
+  --color-ink: #151515;
+}
+
+body {
+  background-color: var(--color-primary);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom stroke for title */
+.text-stroke {
+  -webkit-text-stroke: 2px var(--color-ink);
+}
+
+/* Custom scrollbar for the entire window */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-primary);
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(21, 21, 21, 0.4);
+  border-radius: 20px;
+  border: 2px solid var(--color-primary);
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(21, 21, 21, 0.6);
+}
